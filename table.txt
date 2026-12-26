@@ -1,0 +1,30 @@
+current CP2K master
+molecule             V/nm  no field    EFIELD   EXT_POT  Debye; largest force difference (Ha/bohr)
+acetonitrile           +2   -4.2947   -3.9440   -4.2947  2.1e-02
+ammonia                +2   -1.9597   -1.8894   -1.9597  2.2e-02
+benzonitrile           +2   -5.0773   -3.9838   -5.0773  2.2e-02
+fluorobenzene          +2   -2.0050   -1.2914   -2.0050  3.3e-02
+formaldehyde           +2   -2.8793   -2.7028   -2.8793  2.8e-02
+hydrogen_fluoride      +2   -2.0372   -1.9944   -2.0372  2.9e-02
+nitric_oxide           +2   -0.2826   -0.1551   -0.2826  2.5e-02
+nitrobenzene           +2   -5.5761   -4.6234   -5.5761  2.7e-02
+p-nitroaniline         +2   -7.8474   -6.6446   -7.8474  2.8e-02
+p-nitroaniline         +4   -7.8474   -5.4728   -7.8474  5.5e-02
+p-nitroaniline         -2   -7.8474   -9.0891   -7.8474  2.8e-02
+p-nitroaniline         -4   -7.8474  -10.3791   -7.8474  5.6e-02
+water                  +2    2.1527    2.2065    2.1527  2.5e-02
+this pull request
+molecule             V/nm  no field    EFIELD   EXT_POT  Debye; largest force difference (Ha/bohr)
+acetonitrile           +2   -4.2947   -3.9440   -3.9440  5.6e-09
+ammonia                +2   -1.9597   -1.8894   -1.8894  1.2e-08
+benzonitrile           +2   -5.0773   -3.9838   -3.9838  2.1e-08
+fluorobenzene          +2   -2.0050   -1.2914   -1.2914  6.8e-08
+formaldehyde           +2   -2.8793   -2.7028   -2.7028  2.6e-08
+hydrogen_fluoride      +2   -2.0372   -1.9944   -1.9944  1.3e-08
+nitric_oxide           +2   -0.2826   -0.1551   -0.1551  2.0e-08
+nitrobenzene           +2   -5.5761   -4.6234   -4.6234  5.6e-08
+p-nitroaniline         +2   -7.8474   -6.6446   -6.6446  5.5e-08
+p-nitroaniline         +4   -7.8474   -5.4728   -5.4728  1.1e-07
+p-nitroaniline         -2   -7.8474   -9.0891   -9.0891  5.4e-08
+p-nitroaniline         -4   -7.8474  -10.3791  -10.3791  1.1e-07
+water                  +2    2.1527    2.2065    2.2065  8.3e-09
